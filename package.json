@@ -1,0 +1,29 @@
+{
+  "name": "flagsmith-onboarding-ab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Toggle Wars Track 1 — Real A/B onboarding experiment powered by Flagsmith Feature Flags & Experimentation",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "setup:flagsmith": "node scripts/setup-flagsmith.mjs",
+    "simulate": "node scripts/simulate-traffic.mjs"
+  },
+  "dependencies": {
+    "@flagsmith/flagsmith": "^12.6.0",
+    "@flagsmith/nodejs": "^9.5.0",
+    "lucide-react": "^0.468.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.6.3",
+    "vitest": "^2.1.8"
+  }
+}
