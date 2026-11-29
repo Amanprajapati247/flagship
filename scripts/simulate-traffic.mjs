@@ -95,7 +95,8 @@ async function runSimulation() {
       'Avg Time (s)': summary.arms.quick_start.avgSeconds,
     },
   });
-  console.log(`Relative Lift (quick_start vs control): +${summary.relativeLiftPct}%`);
+  const liftPrefix = summary.relativeLiftPct >= 0 ? '+' : '';
+  console.log(`Relative Lift (quick_start vs control): ${liftPrefix}${summary.relativeLiftPct}%`);
 
   if (!dryRun && unenrolledWarnings > 0) {
     console.warn(
