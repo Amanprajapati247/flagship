@@ -34,6 +34,20 @@ PulseBoard is a developer analytics SaaS onboarding flow built with React, TypeS
 
 ---
 
+## Live Flagsmith Experiment Results
+
+After running `npm run simulate -- --users 300 --seed 42` plus live interactive browser validation (`301` total enrolled identities in Flagsmith Cloud):
+
+| Variant | Exposures | Conversion Rate (`Occ. Rate`) | Lift vs Control | 95% Credible Interval | Chance to Be Best |
+| --- | --- | --- | --- | --- | --- |
+| **Control (`control`)** | 178 | 25.8% | Baseline | Baseline | `< 1%` |
+| **Variant_1 (`quick_start`)** | 123 | 47.2% | **+82.5%** | `[25.5%, 139.5%]` | **`> 99%`** |
+
+![Flagsmith Experimentation Results](docs/flagsmith-experiment-results.png)
+![PulseBoard Live Flagsmith Inspector](docs/pulseboard-live-inspector.png)
+
+---
+
 ## Project Structure
 
 ```text
